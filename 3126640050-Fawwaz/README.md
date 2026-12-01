@@ -17,7 +17,7 @@ gambar pendukung pada folder `assets/` di sebelahnya.
 | 4 | Reverse Proxy, TLS, dan Web Server | [BAB 4](bab-04/DevSecOps_BAB4.md) |
 | 5 | Database Service di Docker: PostgreSQL | [BAB 5](bab-05/DevSecOps_BAB5.md) |
 | 6 | Centralized Logging: Fluent Bit dan PostgreSQL | [BAB 6](bab-06/DevSecOps_BAB6.md) |
-| 7 | — | *belum tersedia* |
+| 7 | Monitoring Resource: Prometheus dan Grafana | [BAB 7](bab-07/DevSecOps_BAB7.md) |
 | 8 | Docker Security: Hardening, Trivy, Private Registry | [BAB 8](bab-08/DevSecOps_BAB8.md) |
 
 ## Video Praktikum Bab 8
@@ -30,6 +30,6 @@ gambar pendukung pada folder `assets/` di sebelahnya.
 
 - Laporan Bab 1–4 merupakan konversi dari laporan DOCX/PDF sebelumnya; isi dan
   bukti dipertahankan.
-- Laporan Bab 5, 6, dan 8 ditulis ulang dalam Markdown dengan gambar dan tabel
+- Laporan Bab 5, 6, 7, dan 8 ditulis dalam Markdown dengan gambar dan tabel
   yang sama seperti versi PDF.
 - Versi PDF tetap tersedia di folder masing-masing untuk keperluan cetak.
