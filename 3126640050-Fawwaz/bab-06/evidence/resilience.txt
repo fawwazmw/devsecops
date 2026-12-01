@@ -1,0 +1,6 @@
+log rows after: 132
+ time | service | event | sev 
+------+---------+-------+-----
+(0 rows)
+
+pgsql metrics: {'proc_records': 131, 'retries': 11, 'retries_failed': 8, 'dropped_records': 19, 'retried_records': 24}

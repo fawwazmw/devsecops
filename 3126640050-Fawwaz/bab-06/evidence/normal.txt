@@ -1,0 +1,8 @@
+[PASS] Portal PMB siap
+[INFO] Request ID: REQ-cb432e1d71b0450e946ff65a635a6ddc
+              public_id               |  status  | attempt | failure_code |              request_id              
+--------------------------------------+----------+---------+--------------+--------------------------------------
+ c3d0ee80-437d-47ee-b00a-4dca4a85dd2c | VERIFIED |       1 |              | REQ-cb432e1d71b0450e946ff65a635a6ddc
+(1 row)
+
+[PASS] Demo normal selesai. Status yang diharapkan: VERIFIED.

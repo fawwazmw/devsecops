@@ -1,0 +1,5 @@
+  status  | attempt | failure_code |              request_id              
+----------+---------+--------------+--------------------------------------
+ VERIFIED |       1 |              | REQ-bdc131bb6bb145499ff29f9bf57024d8
+(1 row)
+

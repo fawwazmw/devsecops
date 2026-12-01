@@ -1,0 +1,9 @@
+[PASS] Portal PMB siap
+[INFO] Request ID: REQ-8d2d430b010342d6bdf73a5d88ecac8c
+              public_id               | status | attempt |  failure_code  |              request_id              
+--------------------------------------+--------+---------+----------------+--------------------------------------
+ f2b96dbc-b1dd-4b0b-98f3-995bae5f82d9 | FAILED |       3 | VERIFY-TIMEOUT | REQ-8d2d430b010342d6bdf73a5d88ecac8c
+(1 row)
+
+[INFO] Gunakan request ID di atas pada queries/incident-analysis.sql.
+[PASS] Demo insiden selesai. Status yang diharapkan: FAILED / VERIFY-TIMEOUT.

@@ -1,0 +1,16 @@
+Pager usage is off.
+        time         |       service       |         event          |  sev  | attempt |      code      
+---------------------+---------------------+------------------------+-------+---------+----------------
+ 2026-10-27 11:47:32 | registration-api    | registration_submitted | INFO  |         | 
+ 2026-10-27 11:47:32 | registration-api    | http_request           | INFO  |         | 
+ 2026-10-27 11:47:33 | verification-worker | verification_started   | INFO  |         | 
+ 2026-10-27 11:47:34 | verification-worker | verification_completed | INFO  | 1       | 
+ 2026-10-27 11:47:41 | registration-api    | registration_submitted | INFO  |         | 
+ 2026-10-27 11:47:41 | registration-api    | http_request           | INFO  |         | 
+ 2026-10-27 11:47:42 | verification-worker | verification_started   | INFO  |         | 
+ 2026-10-27 11:47:42 | verification-worker | verification_retry     | WARN  | 1       | 
+ 2026-10-27 11:47:43 | verification-worker | verification_retry     | WARN  | 2       | 
+ 2026-10-27 11:47:44 | verification-worker | verification_retry     | WARN  | 3       | 
+ 2026-10-27 11:47:45 | verification-worker | dependency_timeout     | ERROR | 3       | VERIFY-TIMEOUT
+(11 rows)
+
