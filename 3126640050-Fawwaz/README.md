@@ -33,3 +33,13 @@ gambar pendukung pada folder `assets/` di sebelahnya.
 - Laporan Bab 5, 6, 7, dan 8 ditulis dalam Markdown dengan gambar dan tabel
   yang sama seperti versi PDF.
 - Versi PDF tetap tersedia di folder masing-masing untuk keperluan cetak.
+
+## Paket D — Ujian Praktik Bab 6–7
+
+Materi persiapan Paket D (least privilege, retensi, promtool, recording rule,
+resilience logging):
+
+- [Jawaban Paket D](paket-D/JAWABAN-PAKET-D.md)
+- [Runbook demo 25 menit](paket-D/RUNBOOK-DEMO-PAKET-D.md)
+- [Runbook video 12–15 menit](paket-D/RUNBOOK-VIDEO-PAKET-D.md)
+- [Evidence](paket-D/evidence/)

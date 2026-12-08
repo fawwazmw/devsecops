@@ -1,0 +1,4 @@
+ Container lab-bab-07-prometheus-run-9df44439913a Creating 
+ Container lab-bab-07-prometheus-run-9df44439913a Created 
+  SUCCESS
+

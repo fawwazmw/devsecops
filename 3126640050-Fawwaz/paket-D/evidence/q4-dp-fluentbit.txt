@@ -1,0 +1,7 @@
+                                     Access privileges
+ Schema |   Name    | Type  |       Access privileges       | Column privileges | Policies 
+--------+-----------+-------+-------------------------------+-------------------+----------
+ logs   | fluentbit | table | log_admin=arwdDxt/log_admin  +|                   | 
+        |           |       | fluentbit_writer=ar/log_admin |                   | 
+(1 row)
+

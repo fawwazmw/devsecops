@@ -1,0 +1,3 @@
+recording rule : 80.17960331851856 %  @ 1796129627.777
+manual query   : 79.12103321481486 %
+selisih        : 1.059 poin persen

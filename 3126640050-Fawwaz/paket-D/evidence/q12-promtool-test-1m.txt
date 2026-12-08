@@ -1,0 +1,12 @@
+ Container lab-bab-07-prometheus-run-22358b73113d Creating 
+ Container lab-bab-07-prometheus-run-22358b73113d Created 
+  FAILED:
+    alertname: TargetDown, time: 1m, 
+        exp:[
+            0:
+              Labels:{alertname="TargetDown", category="availability", instance="node-exporter:9100", job="node-exporter", severity="warning"}
+              Annotations:{description="Job node-exporter gagal discrape selama sedikitnya satu menit.", summary="Target node-exporter:9100 tidak dapat discrape"}
+            ], 
+        got:[]
+
+

@@ -1,0 +1,9 @@
+rows after: 6803
+        time         |       service       |         event          | sev  
+---------------------+---------------------+------------------------+------
+ 2026-12-01 12:56:16 | registration-api    | registration_submitted | INFO
+ 2026-12-01 12:56:16 | registration-api    | http_request           | INFO
+ 2026-12-01 12:56:17 | verification-worker | verification_started   | INFO
+ 2026-12-01 12:56:18 | verification-worker | verification_completed | INFO
+(4 rows)
+

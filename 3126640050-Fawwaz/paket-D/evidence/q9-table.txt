@@ -1,0 +1,11 @@
+                        Table "logs.fluentbit"
+ Column |            Type             | Collation | Nullable | Default 
+--------+-----------------------------+-----------+----------+---------
+ tag    | text                        |           | not null | 
+ time   | timestamp without time zone |           | not null | 
+ data   | jsonb                       |           | not null | 
+Indexes:
+    "idx_fluentbit_data_gin" gin (data)
+    "idx_fluentbit_tag" btree (tag)
+    "idx_fluentbit_time" btree ("time" DESC)
+

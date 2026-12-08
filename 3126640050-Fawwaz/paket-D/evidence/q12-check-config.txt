@@ -1,0 +1,12 @@
+ Container lab-bab-07-prometheus-run-7ab0168cd83b Creating 
+ Container lab-bab-07-prometheus-run-7ab0168cd83b Created 
+Checking /etc/prometheus/prometheus.yml
+  SUCCESS: 2 rule files found
+ SUCCESS: /etc/prometheus/prometheus.yml is valid prometheus config file syntax
+
+Checking /etc/prometheus/rules/recording-rules.yml
+  SUCCESS: 3 rules found
+
+Checking /etc/prometheus/rules/alert-rules.yml
+  SUCCESS: 3 rules found
+

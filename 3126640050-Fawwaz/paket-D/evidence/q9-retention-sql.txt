@@ -1,0 +1,7 @@
+-- 7. Preview data sebelum retensi. Jangan hapus tanpa review.
+SELECT count(*) AS candidate_for_deletion
+FROM logs.fluentbit
+WHERE time < CURRENT_TIMESTAMP - INTERVAL '7 days';
+
+-- DELETE FROM logs.fluentbit
+-- WHERE time < CURRENT_TIMESTAMP - INTERVAL '7 days';

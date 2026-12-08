@@ -1,0 +1,7 @@
+                        List of schemas
+ Name |   Owner   |       Access privileges       | Description 
+------+-----------+-------------------------------+-------------
+ logs | log_admin | log_admin=UC/log_admin       +| 
+      |           | fluentbit_writer=UC/log_admin | 
+(1 row)
+

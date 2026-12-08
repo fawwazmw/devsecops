@@ -1,0 +1,8 @@
+              request_id              |         event          | n 
+--------------------------------------+------------------------+---
+ REQ-f56998e49a4c49d48e0b5ddf7c744fbe | http_request           | 1
+ REQ-f56998e49a4c49d48e0b5ddf7c744fbe | registration_submitted | 1
+ REQ-f56998e49a4c49d48e0b5ddf7c744fbe | verification_completed | 1
+ REQ-f56998e49a4c49d48e0b5ddf7c744fbe | verification_started   | 1
+(4 rows)
+
